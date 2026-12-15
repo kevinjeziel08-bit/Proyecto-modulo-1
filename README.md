@@ -18,15 +18,15 @@
 ├── problema-1/
 │   ├── diagrama.mermaid
 │   ├── diagrama.png
-│   └── seudocodigo.txt
+│   └── pseudocodigo.txt
 ├── problema-2/
 │   ├── diagrama.mermaid
 │   ├── diagrama.png
-│   └── seudocodigo.txt
+│   └── pseudocodigo.txt
 └── problema-3/
     ├── diagrama.mermaid
     ├── diagrama.png
-    └── seudocodigo.txt
+    └── pseudocodigo.txt
 ```
 
 ## Video demostrativo
