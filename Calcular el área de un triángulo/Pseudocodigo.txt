@@ -1,0 +1,13 @@
+ALGORITMO area_triangulo
+VARIABLES:
+    base: Real
+    altura: Real
+    area: Real
+INICIO
+    ESCRIBIR "Ingresa la base del triángulo: "
+    LEER base
+    ESCRIBIR "Ingresa la altura del triángulo: "
+    LEER altura
+    area = (base * altura) / 2
+    ESCRIBIR "El área del triángulo es: ", area
+FIN
