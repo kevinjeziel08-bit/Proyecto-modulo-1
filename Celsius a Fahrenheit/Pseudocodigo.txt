@@ -1,0 +1,10 @@
+ALGORITMO celsius_a_fahrenheit
+VARIABLES:
+    celsius: Real
+    fahrenheit: Real
+INICIO
+    ESCRIBIR "Ingresa los grados Celsius: "
+    LEER celsius
+    fahrenheit = (celsius * 9 / 5) + 32
+    ESCRIBIR "Equivale a grados Fahrenheit: ", fahrenheit
+FIN
