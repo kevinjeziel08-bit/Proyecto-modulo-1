@@ -31,7 +31,7 @@
 
 ## Video demostrativo
 
-- **Enlace al video:** [Pega aquí tu enlace de YouTube no listado o Google Drive]
+- **Enlace al video:** (https://youtu.be/Oh0HAvfpDWo)
 
 ## Declaración de uso de IA
 
