@@ -1,0 +1,16 @@
+ALGORITMO positivo_negativo_cero
+VARIABLES:
+    numero: Real
+INICIO
+    ESCRIBIR "Ingresa un número: "
+    LEER numero
+    SI (numero > 0) ENTONCES
+        ESCRIBIR "El número es positivo"
+    SINO
+        SI (numero < 0) ENTONCES
+            ESCRIBIR "El número es negativo"
+        SINO
+            ESCRIBIR "El número es cero"
+        FIN SI
+    FIN SI
+FIN
